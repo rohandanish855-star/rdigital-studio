@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090909">
+
+    <title>LUXORA | Exceptional Living</title>
+
+    <meta name="description" content="Discover exceptional luxury properties and extraordinary living experiences with LUXORA.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PAGE LOADER -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">LUXORA</div>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+
+    <!-- NAVBAR -->
+    <header class="navbar" id="navbar">
+        <a href="#home" class="logo">LUXORA<span>.</span></a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#properties">Properties</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+            <a href="#contact" class="nav-cta">Let's Talk</a>
+        </nav>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="hero-label">THE ART OF EXCEPTIONAL LIVING</span>
+
+                <h1 class="hero-title">
+                    Discover Your
+                    <span>Extraordinary</span>
+                    Place.
+                </h1>
+
+                <p class="hero-description">
+                    A world of exceptional properties, timeless architecture
+                    and extraordinary living experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#properties" class="primary-btn">
+                        Explore Properties
+                    </a>
+
+                    <a href="#about" class="secondary-btn">
+                        Discover LUXORA
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-bottom">
+                <span>EST. 2026</span>
+                <span>EXCLUSIVE REAL ESTATE COLLECTION</span>
+                <span>01 — 04</span>
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+
+            <div class="about-container">
+
+                <div class="about-heading">
+                    <span class="section-label">01 / ABOUT LUXORA</span>
+
+                    <h2>
+                        Beyond Properties.
+                        <span>Beyond Expectations.</span>
+                    </h2>
+                </div>
+
+                <div class="about-text">
+                    <p>
+                        At LUXORA, we believe exceptional living begins
+                        with exceptional spaces. Every property tells
+                        a story of design, elegance and individuality.
+                    </p>
+
+                    <a href="#experience" class="text-link">
+                        Discover Our Philosophy →
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat">
+                    <h3>120+</h3>
+                    <p>Exclusive Properties</p>
+                </div>
+
+                <div class="stat">
+                    <h3>18</h3>
+                    <p>Global Destinations</p>
+                </div>
+
+                <div class="stat">
+                    <h3>12+</h3>
+                    <p>Years of Experience</p>
+                </div>
+
+                <div class="stat">
+                    <h3>98%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROPERTIES SECTION -->
+        <section class="properties" id="properties">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">02 / OUR COLLECTION</span>
+                    <h2>Featured <span>Properties</span></h2>
+                </div>
+
+                <p>
+                    Explore a curated collection of remarkable
+                    residences from around the world.
+                </p>
+            </div>
+
+
+            <!-- PROPERTY SEARCH -->
+            <div class="property-search">
+
+                <div class="search-field">
+                    <label for="propertySearch">Search Location</label>
+                    <input
+                        type="search"
+                        id="propertySearch"
+                        placeholder="Search city or property..."
+                    >
+                </div>
+
+                <div class="search-field">
+                    <label for="typeFilter">Property Type</label>
+                    <select id="typeFilter">
+                        <option value="all">All Properties</option>
+                        <option value="villa">Villa</option>
+                        <option value="residence">Residence</option>
+                        <option value="estate">Estate</option>
+                    </select>
+                </div>
+
+                <div class="search-field">
+                    <label for="priceFilter">Maximum Price</label>
+                    <select id="priceFilter">
+                        <option value="all">Any Price</option>
+                        <option value="4000000">Up to $4M</option>
+                        <option value="5000000">Up to $5M</option>
+                        <option value="6000000">Up to $6M</option>
+                        <option value="7000000">Up to $7M</option>
+                    </select>
+                </div>
+
+                <button type="button" id="resetFilters" class="search-reset">
+                    Reset
+                </button>
+
+            </div>
+
+            <p class="property-results" id="propertyResults" aria-live="polite">
+                Showing all properties
+            </p>
+
+
+            <!-- PROPERTY CARDS -->
+            <div class="property-grid" id="propertyGrid">
+
+
+                <!-- PROPERTY 1 -->
+                <article
+                    class="property-card"
+                    data-location="los angeles"
+                    data-type="residence"
+                    data-price="4800000"
+                >
+
+                    <div class="property-image property-one">
+
+                        <span class="property-tag">FEATURED</span>
+                        <span class="property-number">01</span>
+
+                        <a href="#contact" class="image-arrow" aria-label="Enquire about The Glass Residence">
+                            ↗
+                        </a>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <div class="property-info-top">
+                            <div>
+                                <h3>The Glass Residence</h3>
+                                <p>Los Angeles, California</p>
+                            </div>
+
+                            <span class="property-price">$4.8M</span>
+                        </div>
+
+                        <div class="property-details">
+                            <span>4 Bedrooms</span>
+                            <span>3 Bathrooms</span>
+                            <span>4,200 SQ FT</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROPERTY 2 -->
+                <article
+                    class="property-card"
+                    data-location="dubai"
+                    data-type="villa"
+                    data-price="6200000"
+                >
+
+                    <div class="property-image property-two">
+
+                        <span class="property-tag">EXCLUSIVE</span>
+                        <span class="property-number">02</span>
+
+                        <a href="#contact" class="image-arrow" aria-label="Enquire about Villa Serenity">
+                            ↗
+                        </a>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <div class="property-info-top">
+                            <div>
+                                <h3>Villa Serenity</h3>
+                                <p>Dubai, United Arab Emirates</p>
+                            </div>
+
+                            <span class="property-price">$6.2M</span>
+                        </div>
+
+                        <div class="property-details">
+                            <span>5 Bedrooms</span>
+                            <span>4 Bathrooms</span>
+                            <span>5,800 SQ FT</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROPERTY 3 -->
+                <article
+                    class="property-card"
+                    data-location="london"
+                    data-type="estate"
+                    data-price="3900000"
+                >
+
+                    <div class="property-image property-three">
+
+                        <span class="property-tag">NEW ARRIVAL</span>
+                        <span class="property-number">03</span>
+
+                        <a href="#contact" class="image-arrow" aria-label="Enquire about The Modern Estate">
+                            ↗
+                        </a>
+
+                    </div>
+
+                    <div class="property-info">
+
+                        <div class="property-info-top">
+                            <div>
+                                <h3>The Modern Estate</h3>
+                                <p>London, United Kingdom</p>
+                            </div>
+
+                            <span class="property-price">$3.9M</span>
+                        </div>
+
+                        <div class="property-details">
+                            <span>4 Bedrooms</span>
+                            <span>3 Bathrooms</span>
+                            <span>3,900 SQ FT</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="no-properties" id="noProperties" hidden>
+                No properties match your search. Try changing your filters.
+            </p>
+
+        </section>
+
+
+        <!-- EXPERIENCE SECTION -->
+        <section class="experience" id="experience">
+
+            <div class="experience-overlay"></div>
+
+            <div class="experience-content">
+
+                <span class="section-label">03 / THE LUXORA EXPERIENCE</span>
+
+                <h2>
+                    Where Architecture
+                    Meets <span>Emotion.</span>
+                </h2>
+
+                <p>
+                    More than finding a property, discover a place
+                    that reflects your vision of extraordinary living.
+                </p>
+
+                <a href="#contact" class="primary-btn">
+                    Begin Your Journey
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY SECTION -->
+        <section class="gallery-section" id="gallery">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">04 / VISUAL STORIES</span>
+                    <h2>Spaces That <span>Inspire</span></h2>
+                </div>
+
+                <p>
+                    A closer look at architecture, interiors
+                    and extraordinary spaces.
+                </p>
+
+            </div>
+
+
+            <div class="gallery-grid">
+
+                <div class="gallery-item">
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
+                        alt="Modern luxury residence"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="gallery-item">
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85"
+                        alt="Elegant contemporary interior"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="gallery-item">
+                    <img
+                        src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=85"
+                        alt="Luxury living room design"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="gallery-item">
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85"
+                        alt="Architectural luxury property"
+                        loading="lazy"
+                    >
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact" id="contact">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-label">05 / GET IN TOUCH</span>
+                    <h2>Let's Start a <span>Conversation.</span></h2>
+                </div>
+
+                <p>
+                    Have a vision for your next home?
+                    Let us know what you are looking for.
+                </p>
+
+            </div>
+
+
+            <div class="contact-grid">
+
+                <div class="contact-info">
+
+                    <h3>Exceptional living starts with a conversation.</h3>
+
+                    <p>
+                        Tell us about your dream property and
+                        explore the possibilities with LUXORA.
+                    </p>
+
+                    <div class="contact-detail">
+                        <span>LOCATION</span>
+                        <p>Worldwide Property Collection</p>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>AVAILABILITY</span>
+                        <p>By Appointment</p>
+                    </div>
+
+                </div>
+
+
+                <form id="contactForm" class="contact-form">
+
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="interest">Property Interest</label>
+
+                        <select id="interest" name="interest" required>
+                            <option value="">Select an option</option>
+                            <option value="villa">Luxury Villa</option>
+                            <option value="residence">Luxury Residence</option>
+                            <option value="estate">Private Estate</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            placeholder="Tell us about your requirements..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="primary-btn">
+                        Send Inquiry
+                    </button>
+
+                    <p id="formMessage" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- GALLERY LIGHTBOX -->
+    <div class="gallery-lightbox" id="galleryLightbox"
+         role="dialog" aria-modal="true"
+         aria-label="Gallery image viewer">
+
+        <button id="closeGallery" type="button"
+                aria-label="Close gallery">
+            &times;
+        </button>
+
+        <img id="lightboxImage" src="" alt="">
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-top">
+
+            <a href="#home" class="logo">LUXORA<span>.</span></a>
+
+            <p>
+                The art of exceptional living.
+            </p>
+
+            <a href="#home" class="back-to-top">
+                BACK TO TOP ↑
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 LUXORA. All Rights Reserved.</p>
+            <p>DESIGNED WITH ELEGANCE.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
